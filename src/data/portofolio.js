@@ -5,7 +5,7 @@ export const profile = {
   initials : 'AR',
   role : 'Teacher',
   tagline : '"This too shall pass"',
-  cvUrl : 'https://drive.google.com/drive/folders/12QLiZk8clFqY0M7Vz92DJSyi9Qr61vTE?usp=sharing',
+  cvUrl : 'https://docs.google.com/document/d/1cZf2xK3GEO_kdMSvaVbHK1XE2XkNa14C/edit?usp=sharing&ouid=114046222181215644499&rtpof=true&sd=true',
   photo : '/foto.jpg',
   about : [
     "I am an experienced teacher at SMK Muhammadiyah 2 Cibiru with 10 years of teaching experience in Software Engineering (RPL) and Computer and Network Engineering (TKJ). I am passionate about education, particularly in developing students' technical competencies, practical skills, and ability to adapt to the rapidly evolving world of technology. Beyond academic and technical achievements, I strongly believe that education should also shape students' character, personality, discipline, responsibility, and integrity. I pay close attention to developing students' critical thinking, creativity, and problem-solving skills while encouraging them to become independent, confident, and lifelong learners. My goal is to help students grow into competent professionals with strong character who are ready to face future challenges and contribute positively to society.",
